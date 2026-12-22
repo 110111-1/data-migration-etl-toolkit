@@ -1,0 +1,30 @@
+# Environnements virtuels & Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets, tokens & variables d'environnement
+.env
+.env.*
+*TOKEN*
+*token*
+*secret*
+*password*
+*credentials*
+
+# Données sensibles & fichiers temporaires
+*.csv
+~$*.xlsx
+*.log
+
+# Système (Windows / macOS / IDE)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
